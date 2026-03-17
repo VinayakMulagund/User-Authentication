@@ -10,7 +10,7 @@ app.use(express.json())
 app.use(cors())
 dd()
 
-app.use('/api/auth', require('./routes/authMiddleware'))
+app.use('/api/auth', require('./routes/authRoute'))
 
 app.listen(process.env.PORT,()=>{
       console.log(`Server running on ${process.env.PORT}`)
